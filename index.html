@@ -840,9 +840,8 @@
   </div>
 
   <div class="nav-section">
-    <div class="nav-label">Labs</div>
-    <a href="#lab1" class="nav-link">🔍 Lab 1 — Find &amp; Fix <span class="badge">15 min</span></a>
-    <a href="#lab2" class="nav-link">🚀 Lab 2 — Plan &amp; Build <span class="badge">10 min</span></a>
+    <div class="nav-label">Lab</div>
+    <a href="#lab" class="nav-link">🔍 Observe, Investigate &amp; Fix <span class="badge">25 min</span></a>
   </div>
 
   <div class="nav-section">
@@ -864,7 +863,7 @@
     <div class="hero-meta">
       <div class="hero-meta-item">⏱ <strong>25 minutes</strong></div>
       <div class="hero-meta-item">🎯 <strong>Developers &amp; SREs</strong></div>
-      <div class="hero-meta-item">☁️ <strong>Runs in Codespace — nothing to install</strong></div>
+      <div class="hero-meta-item">☁️ <strong>Runs in your browser — nothing to install</strong></div>
     </div>
   </div>
 
@@ -872,17 +871,22 @@
   <section class="content-section">
     <div class="section-eyebrow">What you'll build</div>
     <div class="section-title">From blind spots to shipped fixes — in one session</div>
-    <p class="section-intro">In this workshop you'll use Bluebox — an observability agent — alongside your coding agent to investigate a real production problem on a live ecommerce app that's already running for you, and leverage those insights to code and deploy the fix. All driven by actual production telemetry rather than guesswork.</p>
+    <p class="section-intro">In this workshop you'll use the Bluebox UI to observe a live ecommerce app that's already running for you, ask questions about its production data, and run an investigation that finds the root cause of a real problem. Bluebox then files a GitHub issue with the full evidence trail, ready to hand to a coding agent. Everything here can also be driven from your coding agent via Bluebox MCP and skills — today we'll stay in the Bluebox UI.</p>
 
     <div class="workflow">
       <div class="workflow-step">
-        <div class="workflow-icon">🔥</div>
-        <span>Generate load &amp; break it</span>
+        <div class="workflow-icon">👀</div>
+        <span>Observe your data</span>
+      </div>
+      <div class="workflow-arrow">→</div>
+      <div class="workflow-step">
+        <div class="workflow-icon">💬</div>
+        <span>Chat for insights</span>
       </div>
       <div class="workflow-arrow">→</div>
       <div class="workflow-step">
         <div class="workflow-icon">🔍</div>
-        <span>Bluebox investigates</span>
+        <span>Investigate the root cause</span>
       </div>
       <div class="workflow-arrow">→</div>
       <div class="workflow-step">
@@ -892,26 +896,31 @@
       <div class="workflow-arrow">→</div>
       <div class="workflow-step">
         <div class="workflow-icon">🤖</div>
-        <span>Coding agent fixes &amp; PRs</span>
-      </div>
-      <div class="workflow-arrow">→</div>
-      <div class="workflow-step">
-        <div class="workflow-icon">✅</div>
-        <span>Validate with Bluebox</span>
+        <span>Hand off to your coding agent</span>
       </div>
     </div>
 
     <h3 class="subsection">What's in this workshop</h3>
     <div class="feature-grid" style="margin-bottom: 28px;">
       <div class="feature-card">
+        <div class="icon">👀</div>
+        <h4>1 — Observe with Bluebox</h4>
+        <p>Look at the telemetry coming in from the shop and explore its traces in the Bluebox UI.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">💬</div>
+        <h4>2 — Chat for insights</h4>
+        <p>Instead of analyzing every trace by hand, ask Bluebox questions about response time and failure rate.</p>
+      </div>
+      <div class="feature-card">
         <div class="icon">🔍</div>
-        <h4>Lab 1 — Find &amp; Fix</h4>
-        <p>Generate load on a broken app, watch Bluebox investigate the root cause, create a GitHub issue from the findings, and have your coding agent write and deploy the fix — grounded in production evidence.</p>
+        <h4>3 — Investigate &amp; fix</h4>
+        <p>Run an investigation to find the root cause of a real problem and see the GitHub issue Bluebox files for your coding agent.</p>
       </div>
       <div class="feature-card">
         <div class="icon">🚀</div>
-        <h4>Lab 2 — Plan &amp; Build</h4>
-        <p>Before writing a single line, your coding agent checks production health with Bluebox, uses live telemetry to plan a new feature, then predicts what breaks at 100× traffic before the marketing campaign goes live.</p>
+        <h4>4 — How do we improve?</h4>
+        <p>Look ahead to a 10× traffic Flash Sale and ask Bluebox what to resolve before launch.</p>
       </div>
     </div>
 
@@ -946,11 +955,11 @@
     <p style="color: var(--gray); font-style: italic; font-size: 14px; margin-top: 4px; margin-bottom: 24px;">Bluebox is the missing production observability layer. It checks what your agent can't see, so you can merge with confidence.</p>
 
     <h3 class="subsection">What's already set up for you</h3>
-    <p style="color: #374151; line-height: 1.75; margin-bottom: 12px;">The connections have been configured ahead of time, so you can go straight to the labs. Here's what's running in your environment:</p>
+    <p style="color: #374151; line-height: 1.75; margin-bottom: 12px;">The connections have been configured ahead of time, so you can go straight to the lab. Here's what's running in your environment:</p>
     <div style="background: var(--dark); border-radius: 12px; padding: 16px; margin-bottom: 20px;">
       <svg viewBox="0 0 880 540" role="img" aria-labelledby="arch-title arch-desc" style="width:100%;height:auto;display:block;font-family:var(--font);">
         <title id="arch-title">How the workshop environment fits together</title>
-        <desc id="arch-desc">Bluebox observes the Workshop Shop app. GitHub Copilot asks Bluebox questions and receives insights, and pushes pull requests to GitHub. Bluebox analyzes problems and creates issues in GitHub.</desc>
+        <desc id="arch-desc">Bluebox observes the Workshop Shop app. A coding agent (GitHub Copilot) asks Bluebox questions and receives insights, and pushes pull requests to GitHub. Bluebox analyzes problems and creates issues in GitHub.</desc>
         <defs>
           <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2DD4BF"/></marker>
         </defs>
@@ -986,11 +995,12 @@
         </g>
       </svg>
     </div>
+    <p style="color: var(--gray); font-size: 14px; font-style: italic; margin-bottom: 16px;">Today you'll work in the Bluebox UI. The coding agent side of the diagram is something your instructor will demonstrate — the same workflows can be run from the agent.</p>
     <ul style="color: #374151; line-height: 1.75; margin: 0 0 20px 20px;">
       <li><strong>GitHub:</strong> a GitHub account (credentials provided at the workshop) with your own copy (fork) of the Workshop Shop repo. Bluebox files its investigation issues here.</li>
       <li><strong>Bluebox:</strong> your workspace is connected to that GitHub repo. It receives OpenTelemetry data from the app and creates issues from its findings.</li>
-      <li><strong>Codespace:</strong> runs the Workshop Shop app, already sending telemetry to Bluebox, alongside VS Code in the browser.</li>
-      <li><strong>VS Code with GitHub Copilot:</strong> your coding agent, already connected to Bluebox so it can use production context when planning and fixing.</li>
+      <li><strong>Codespace:</strong> runs the Workshop Shop app, already sending telemetry to Bluebox.</li>
+      <li><strong>Coding agent:</strong> VS Code with GitHub Copilot is connected to Bluebox, so it can use production context to plan and fix. You can do everything in this lab from the agent via MCP and skills — we'll stay in the Bluebox UI today.</li>
     </ul>
 
     <h3 class="subsection">The demo app: Workshop Shop</h3>
@@ -999,347 +1009,154 @@
       <div class="callout-icon">💡</div>
       <div class="callout-body">
         <div class="callout-label">No local setup required</div>
-        <p>Everything runs in a GitHub Codespace. You'll be given GitHub credentials at the workshop — all you need is a browser, with nothing to install on your machine.</p>
+        <p>The app is already running in a GitHub Codespace. You'll be given credentials at the workshop and work in the Bluebox UI in your browser — nothing to install on your machine.</p>
       </div>
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════ -->
-  <!-- LAB 1                                       -->
+  <!-- LAB                                         -->
   <!-- ═══════════════════════════════════════════ -->
-  <section class="content-section" id="lab1">
+  <section class="content-section" id="lab">
     <div class="lab-header">
-      <div class="lab-number">1</div>
+      <div class="lab-number">⚡</div>
       <div>
-        <div class="section-eyebrow">Lab 1 · ~15 minutes</div>
-        <div class="section-title" style="margin-bottom:4px;">Find &amp; Fix the Issue</div>
+        <div class="section-eyebrow">Hands-on lab · ~25 minutes</div>
+        <div class="section-title" style="margin-bottom:4px;">Observe, Investigate &amp; Fix</div>
       </div>
     </div>
-    <p class="section-intro">The app has a production problem baked in. You'll generate load to trigger it, watch Bluebox detect it, investigate it, and use your coding agent to ship a fix — all grounded in live production evidence.</p>
+    <p class="section-intro">The Workshop Shop is running and sending telemetry to Bluebox. You'll explore that data, ask questions about it, investigate a production problem, and look ahead to an upcoming sale — all from the Bluebox UI.</p>
 
-    <!-- PART A: Break it -->
-    <h3 class="subsection">Part A — Break It</h3>
-
+    <h3 class="subsection">1 — Observe with Bluebox</h3>
     <div class="step">
       <div class="step-header">
         <div class="step-num">1</div>
-        <div class="step-title">Open the shop, then generate load</div>
+        <div class="step-title">Look at the data coming in</div>
       </div>
       <div class="step-body">
-        <p>First, see what the app looks like when it's healthy.</p>
         <ol class="steps-list">
-          <li>Open the <strong>Ports</strong> panel in your Codespace.</li>
-          <li>Click the forwarded address for port <code>8088</code> to open the shop in your browser.</li>
+          <li>In the Bluebox UI, open <strong>Services</strong> in the left-hand navigation.</li>
+          <li>Click on <strong>shop-api</strong>.</li>
+          <li>Review the traces coming in from the app — request durations, errors, and the calls each request makes.</li>
         </ol>
-        <img src="ports-panel.png" alt="Codespace Ports panel showing port 8088 forwarded with Open in Browser option" style="width: 100%; max-width: 680px; border-radius: 8px; border: 1px solid var(--gray-mid); margin: 8px 0 12px;" />
-        <p>You should see products listed on the homepage. Add a few to the cart and click around — this is the baseline experience.</p>
-        <img src="shop-homepage.png" alt="Workshop Shop homepage showing products listed" style="width: 100%; max-width: 680px; border-radius: 8px; border: 1px solid var(--gray-mid); margin: 8px 0 12px;" />
         <div class="callout note">
           <div class="callout-icon">ℹ️</div>
           <div class="callout-body">
-            <div class="callout-label">App not loading?</div>
-            <p>If the app is not available or throws a 401, run <code>make down</code> in the terminal and wait for all of the containers to show as removed. Then run <code>make up</code>, wait for all of the containers to be started and healthy, and try navigating to the site again.</p>
-          </div>
-        </div>
-        <ol class="steps-list" start="3">
-          <li>Now open the terminal in the Codespace and run the load generator:</li>
-        </ol>
-        <div class="code-block">
-          <div class="code-block-header">
-            <span class="code-lang">bash</span>
-            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
-          </div>
-          <pre>make load</pre>
-        </div>
-        <ol class="steps-list" start="4">
-          <li>While it runs, refresh the shop in your browser and try to browse products. You should see the product list <strong>fail to load</strong> — the page goes blank or shows an error.</li>
-        </ol>
-        <p>The app will recover once the load generator stops after its 60s run. This scenario is one that happens all the time — <em>"It works on my laptop"</em> — but the real problems only surface once production load hits the app.</p>
-        <div class="callout tip">
-          <div class="callout-icon">💡</div>
-          <div class="callout-body">
-            <div class="callout-label">Re-run load if needed</div>
-            <p>If the shop recovers after the 60s run, run <code>make load</code> again. The problem is clearest under concurrent traffic.</p>
+            <div class="callout-label">That's a lot of data</div>
+            <p>Bluebox collects this telemetry continuously from the app. Reading through every trace by hand doesn't scale — so next, we'll just ask questions.</p>
           </div>
         </div>
       </div>
     </div>
 
+    <h3 class="subsection">2 — Chat for Insights</h3>
     <div class="step">
       <div class="step-header">
         <div class="step-num">2</div>
-        <div class="step-title">Start an investigation in Bluebox</div>
+        <div class="step-title">Ask Bluebox a question</div>
       </div>
       <div class="step-body">
+        <p>We don't want to analyze all of these traces manually. Let's ask questions instead.</p>
         <ol class="steps-list">
-          <li>In Bluebox, click <strong>+ New</strong> in the sidebar (or go to <strong>Investigations → New investigation</strong>).</li>
-          <li>Describe what you experienced:</li>
+          <li>Click <strong>+ New</strong> in the upper left of the Bluebox UI.</li>
+          <li>Start a new <strong>Chat</strong> and ask:</li>
+        </ol>
+        <div class="prompt-box">
+          <div class="prompt-label">Bluebox chat</div>
+          <p>What is the current response time and failure rate of our shop api?</p>
+        </div>
+        <div class="callout tip">
+          <div class="callout-icon">💡</div>
+          <div class="callout-body">
+            <div class="callout-label">Chats are a great way to explore your data</div>
+            <p>You can do this in the Bluebox UI, or from your coding agent via Bluebox MCP and skills. Today we'll focus on the UI.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subsection">3 — Investigate &amp; Fix</h3>
+    <div class="step">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <div class="step-title">Start an investigation</div>
+      </div>
+      <div class="step-body">
+        <p>A <strong>chat</strong> answers a question you ask. An <strong>investigation</strong> goes further: Bluebox's agent works through the problem on its own, testing hypotheses against your telemetry and code, and finishes with a root cause, the supporting evidence, and a recommended fix — plus a GitHub issue with the full evidence trail.</p>
+        <ol class="steps-list">
+          <li>Click <strong>+ New</strong>, then choose <strong>Investigate</strong>.</li>
+          <li>Describe what users are experiencing:</li>
         </ol>
         <div class="prompt-box">
           <div class="prompt-label">Investigation prompt for Bluebox</div>
           <p>Users are reporting that the product catalog and cart aren't loading — the page goes blank or shows an error when there's traffic on the app. What's causing this and what's the root cause?</p>
         </div>
-        <p>Let it run and review the agent reasoning in the investigation as it works. It may take a few minutes to diagnose and find the root cause of the problem.</p>
-      </div>
-    </div>
-
-    <!-- PART B: Investigate -->
-    <h3 class="subsection">Part B — Investigate &amp; Create the Issue</h3>
-
-    <div class="step">
-      <div class="step-header">
-        <div class="step-num">3</div>
-        <div class="step-title">Review the Bluebox investigation</div>
-      </div>
-      <div class="step-body">
-        <p>Read through Bluebox's investigation results. Look for:</p>
-        <ul class="steps-list">
-          <li>The <strong>root cause</strong> — what is the specific failure?</li>
-          <li>The <strong>evidence</strong> — what telemetry data supports it?</li>
-          <li>The <strong>impact</strong> — which endpoints and how many requests are affected?</li>
-          <li>The <strong>recommended fix</strong> — what does Bluebox suggest?</li>
-        </ul>
-        <div class="callout tip">
-          <div class="callout-icon">💡</div>
-          <div class="callout-body">
-            <div class="callout-label">Ask follow-up questions</div>
-            <p>In the investigation chat, you can ask things like: <em>"Which endpoints are most affected?"</em> or <em>"Show me the error rate over time"</em> — Bluebox can answer with production data.</p>
-          </div>
-        </div>
+        <p>Let it run and follow the agent's reasoning as it works. It may take a few minutes to find the root cause.</p>
       </div>
     </div>
 
     <div class="step">
       <div class="step-header">
         <div class="step-num">4</div>
-        <div class="step-title">Create a GitHub issue from the investigation</div>
+        <div class="step-title">Review the results</div>
       </div>
       <div class="step-body">
-        <ol class="steps-list">
-          <li>Once Bluebox completes its investigation, it will automatically create a GitHub issue in your fork with the full root cause, evidence, and recommended fix attached.</li>
-          <li>Open the issue in GitHub (either find the link in the investigation in Bluebox or just open your GitHub repo).</li>
-          <li>Review the findings — this is what your coding agent will use as its starting point.</li>
-        </ol>
-        <img src="github-issue-example.png" alt="Example GitHub issue created by Bluebox showing root cause, hypotheses tested, and recommended actions" style="width: 100%; max-width: 680px; border-radius: 8px; border: 1px solid var(--gray-mid); margin: 12px 0 4px;" />
+        <p>Look for:</p>
+        <ul class="steps-list">
+          <li>The <strong>root cause</strong> — what is the specific failure?</li>
+          <li>The <strong>evidence</strong> — what telemetry supports it?</li>
+          <li>The <strong>impact</strong> — which endpoints and how many requests are affected?</li>
+          <li>The <strong>recommended fix</strong> — what does Bluebox suggest?</li>
+        </ul>
         <img src="bluebox-investigation.png" alt="Bluebox investigation showing completed root cause analysis with system status, cause, resolution, and tracking issue" style="width: 100%; max-width: 680px; border-radius: 8px; border: 1px solid var(--gray-mid); margin: 12px 0 4px;" />
       </div>
     </div>
 
-    <!-- PART C: Fix -->
-    <h3 class="subsection">Part C — Fix It with Your Coding Agent</h3>
-
     <div class="step">
       <div class="step-header">
         <div class="step-num">5</div>
-        <div class="step-title">Hand the issue to your coding agent</div>
+        <div class="step-title">The GitHub issue, ready for a coding agent</div>
       </div>
       <div class="step-body">
-        <ol class="steps-list">
-          <li>Copy the GitHub issue URL from your fork.</li>
-          <li>In your coding agent (Chat in Codespace), paste in your issue link and run this prompt:</li>
-        </ol>
-        <div class="prompt-box">
-          <div class="prompt-label">Coding agent prompt</div>
-          <p>Fix the issue described in this GitHub issue from Bluebox: [paste your GitHub issue URL here]
-
-Ask Bluebox for any additional production data you need to understand the scope of the problem before writing any code.
-
-The fix should be pushed as a PR to the main branch of my repo.</p>
-        </div>
-        <p>Your agent will:</p>
-        <ul class="steps-list">
-          <li>Read the GitHub issue and Bluebox investigation</li>
-          <li>Query Bluebox for any additional context it needs</li>
-          <li>Find the relevant code in the repository</li>
-          <li>Implement the fix</li>
-          <li>Push the changes as a pull request</li>
-        </ul>
+        <p>When the investigation completes, Bluebox files a GitHub issue with the root cause, evidence and recommended actions attached. <strong>Your instructor will show the issue it created</strong> and how it's handed to a coding agent.</p>
+        <img src="github-issue-example.png" alt="Example GitHub issue created by Bluebox showing root cause, hypotheses tested, and recommended actions" style="width: 100%; max-width: 680px; border-radius: 8px; border: 1px solid var(--gray-mid); margin: 12px 0 4px;" />
         <div class="callout note">
           <div class="callout-icon">ℹ️</div>
           <div class="callout-body">
-            <div class="callout-label">What the fix looks like</div>
-            <p>The root cause is an intentionally undersized database connection pool in <code>server.js</code>. Look for <code>databasePool</code> — the fix involves increasing pool capacity. Your agent should find this from the Bluebox evidence.</p>
+            <div class="callout-label">With a coding agent</div>
+            <p>Your coding agent can pick up that issue, pull the investigation evidence from Bluebox, find the code, and open a PR with the fix — so it builds on production evidence instead of re-deriving it.</p>
           </div>
         </div>
       </div>
     </div>
 
+    <h3 class="subsection">4 — How Do We Improve?</h3>
     <div class="step">
       <div class="step-header">
         <div class="step-num">6</div>
-        <div class="step-title">Merge and redeploy</div>
+        <div class="step-title">Look ahead to the Flash Sale</div>
       </div>
       <div class="step-body">
+        <p>Fixing today's problem is only half of it. Let's use Bluebox to get ahead of the next one.</p>
         <ol class="steps-list">
-          <li>Review the pull request your agent created — check the code changes and confirm the fix addresses the root cause Bluebox identified.</li>
+          <li>Click <strong>+ New</strong> and start a new <strong>Chat</strong>.</li>
+          <li>Ask:</li>
         </ol>
-        <div class="callout warning">
-          <div class="callout-icon">⚠️</div>
-          <div class="callout-body">
-            <div class="callout-label">Merge the PR first</div>
-            <p>Before running the commands below, <strong>merge the PR on GitHub</strong>. The <code>git checkout main &amp;&amp; git pull --ff-only origin main</code> command will only pick up the fix once it's merged into your main branch.</p>
-          </div>
+        <div class="prompt-box">
+          <div class="prompt-label">Bluebox chat</div>
+          <p>We are adding a Flash Sale and expect traffic to increase 10x during the sale. Check whether there are any bottlenecks, slow endpoints or database calls we should know about and resolve before we launch the sale.</p>
         </div>
-        <ol class="steps-list" start="2">
-          <li>Once merged, redeploy in the Codespace:</li>
-        </ol>
-        <div class="code-block">
-          <div class="code-block-header">
-            <span class="code-lang">bash — Codespace terminal</span>
-            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
-          </div>
-          <pre><span class="comment"># Pull the merged fix and restart</span>
-git checkout main &amp;&amp; git pull --ff-only origin main
-make down &amp;&amp; make up</pre>
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-header">
-        <div class="step-num">7</div>
-        <div class="step-title">Validate the fix with Bluebox</div>
-      </div>
-      <div class="step-body">
-        <ol class="steps-list">
-          <li>Run the load generator again:</li>
-        </ol>
-        <div class="code-block">
-          <div class="code-block-header">
-            <span class="code-lang">bash</span>
-            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
-          </div>
-          <pre>make load</pre>
-        </div>
-        <ol class="steps-list" start="2">
-          <li>Browse the app in your browser and confirm products load normally.</li>
-        </ol>
+        <p>Bluebox answers from actual production behavior — not generic capacity advice — so you can see what's most likely to break first and what to address before launch.</p>
       </div>
     </div>
 
     <div class="checklist">
-      <h4>✅ Lab 1 Checkpoint</h4>
-      <div class="checklist-item"><div class="check-box"></div><span>Load generated and browser showed product catalog failure</span></div>
-      <div class="checklist-item"><div class="check-box"></div><span>Bluebox investigation completed with root cause identified</span></div>
-      <div class="checklist-item"><div class="check-box"></div><span>GitHub issue created from investigation</span></div>
-      <div class="checklist-item"><div class="check-box"></div><span>Coding agent referenced Bluebox data to write the fix</span></div>
-      <div class="checklist-item"><div class="check-box"></div><span>PR merged and app redeployed</span></div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════ -->
-  <!-- LAB 2                                       -->
-  <!-- ═══════════════════════════════════════════ -->
-  <section class="content-section" id="lab2">
-    <div class="lab-header">
-      <div class="lab-number">2</div>
-      <div>
-        <div class="section-eyebrow">Lab 2 · ~10 minutes</div>
-        <div class="section-title" style="margin-bottom:4px;">Plan Before You Prompt</div>
-      </div>
-    </div>
-    <p class="section-intro">Now that we've fixed that issue, let's use Bluebox to help our coding agent plan and build a new feature. Before building something new, your coding agent checks with Bluebox: is the app healthy? What's the current behavior in production? How will a new feature affect what's already running? Then you build — grounded in reality, not assumptions.</p>
-
-    <!-- PART A -->
-    <!-- PART B: Plan the feature -->
-    <h3 class="subsection">Part B — Plan and Build a New Feature</h3>
-
-    <div class="step">
-      <div class="step-header">
-        <div class="step-num">1</div>
-        <div class="step-title">Plan and build the Flash Sale feature</div>
-      </div>
-      <div class="step-body">
-        <p>Ask your coding agent to check production first, then build the feature:</p>
-        <div class="prompt-box">
-          <div class="prompt-label">Coding agent prompt</div>
-          <p>We are adding a Flash Sale and expect traffic to increase 10x during the sale, so using Bluebox, check whether there are any bottlenecks, slow endpoints or database calls we should know about. Then identify the top 2 most popular products (or ask us which ones to put on sale) and plan and build a "Flash Sale" feature: a sale badge and 20% discount on one or two popular products, shown in both the catalog and the cart. Create a PR with the changes.</p>
-        </div>
-        <p>Your agent will use live production data to inform the design — rather than guessing at product popularity or the code structure.</p>
-        <ol class="steps-list">
-          <li>Review the PR and merge it on GitHub.</li>
-          <li>Redeploy in the Codespace:</li>
-        </ol>
-        <div class="code-block">
-          <div class="code-block-header">
-            <span class="code-lang">bash — Codespace terminal</span>
-            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
-          </div>
-          <pre>git checkout main &amp;&amp; git pull --ff-only origin main
-make down &amp;&amp; make up</pre>
-        </div>
-        <ol class="steps-list" start="3">
-          <li>Open the shop in your browser and confirm the sale badge appears on the featured products.</li>
-        </ol>
-      </div>
-    </div>
-
-    <!-- PART C: 100X -->
-    <h3 class="subsection">Part C — What Breaks at 100× Traffic?</h3>
-
-    <div class="step">
-      <div class="step-header">
-        <div class="step-num">2</div>
-        <div class="step-title">Scenario: A marketing campaign is coming</div>
-      </div>
-      <div class="step-body">
-        <p>The Flash Sale is going live on social media. Marketing expects traffic to spike to <strong>100× current levels</strong> when the campaign drops. Before allocating infrastructure resources, you want to know: <em>what actually breaks first?</em></p>
-        <p>Ask your coding agent to use Bluebox to model the risk:</p>
-        <div class="prompt-box">
-          <div class="prompt-label">Coding agent prompt</div>
-          <p>Using Bluebox, analyze the current production behavior of the shop app. If traffic increased 100 times, what are the most likely failure points? Look at:
-- Database connection patterns and pool behavior
-- Payment service latency and timeout behavior
-- Any endpoints that are already slow or resource-intensive
-
-For each bottleneck you find, suggest what would need to change to handle 100× traffic. We are NOT deploying these changes yet — this is planning only.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-header">
-        <div class="step-num">3</div>
-        <div class="step-title">Review the bottleneck analysis</div>
-      </div>
-      <div class="step-body">
-        <p>Your agent will return an analysis grounded in actual production telemetry — not generic architecture advice. Look for:</p>
-        <ul class="steps-list">
-          <li>Specific endpoints with high DB utilization</li>
-          <li>Payment service timeout behavior under concurrent load</li>
-          <li>Pool or queue limits that would saturate first</li>
-          <li>Recommended infrastructure or code changes per bottleneck</li>
-        </ul>
-        <div class="callout success">
-          <div class="callout-icon">✅</div>
-          <div class="callout-body">
-            <div class="callout-label">The key insight</div>
-            <p>This is the difference between Bluebox-grounded planning and traditional capacity planning: instead of estimating from load test models or guessing, you're making decisions from actual production behavior traces. The bottlenecks Bluebox surfaces are the ones that will actually fail — not theoretical ones.</p>
-          </div>
-        </div>
-        <div class="callout note">
-          <div class="callout-icon">ℹ️</div>
-          <div class="callout-body">
-            <div class="callout-label">What a real Bluebox response looks like</div>
-            <p>Here's what Bluebox surfaced in a real run of this workshop:</p>
-            <ul class="steps-list" style="margin-top: 8px;">
-              <li><strong>DB pool saturation first:</strong> The app uses a 2-slot in-process concurrency limiter with a 250 ms delay per request. At 100× traffic, the queue saturates long before the database itself becomes a bottleneck — latency spikes first, then errors cascade.</li>
-              <li><strong>Payment amplification:</strong> Checkout calls the payment service synchronously with a 150 ms timeout and a retry on failure. At scale, retries multiply load — the payment service slows, the shop API holds threads open, and a double failure loop begins.</li>
-              <li><strong>Cart and checkout are the hot path:</strong> Even with p95 latency around 794 ms after the Lab 1 fix, cart and checkout involve multiple DB round trips per request. At 100× these become the first real failure points, not the product catalog.</li>
-              <li><strong>Planning-only fixes:</strong> Proper DB pooling with backpressure, async payment processing with an outbox pattern, and read-through caching for catalog data — none of which require deploying anything today.</li>
-            </ul>
-          </div>
-        </div>
-        <p>You don't need to implement these changes in the workshop. The goal is to see how production data changes the conversation before you commit infrastructure spend.</p>
-      </div>
-    </div>
-
-    <div class="checklist">
-      <h4>✅ Lab 2 Checkpoint</h4>
-      <div class="checklist-item"><div class="check-box"></div><span>Coding agent assessed production health via Bluebox before building</span></div>
-      <div class="checklist-item"><div class="check-box"></div><span>Bluebox production context used to plan the Flash Sale feature</span></div>
-      <div class="checklist-item"><div class="check-box"></div><span>Flash Sale feature implemented, deployed, and visible in the browser</span></div>
-      <div class="checklist-item"><div class="check-box"></div><span>100× traffic bottleneck analysis completed with production-grounded findings</span></div>
+      <h4>✅ Lab Checkpoint</h4>
+      <div class="checklist-item"><div class="check-box"></div><span>Reviewed shop-api traces in the Bluebox UI</span></div>
+      <div class="checklist-item"><div class="check-box"></div><span>Asked Bluebox about response time and failure rate in a chat</span></div>
+      <div class="checklist-item"><div class="check-box"></div><span>Ran an investigation and identified the root cause</span></div>
+      <div class="checklist-item"><div class="check-box"></div><span>Saw the GitHub issue Bluebox created for the coding agent</span></div>
+      <div class="checklist-item"><div class="check-box"></div><span>Asked Bluebox what to resolve before the Flash Sale</span></div>
     </div>
   </section>
 
@@ -1426,7 +1243,7 @@ For each bottleneck you find, suggest what would need to change to handle 100× 
   }
 
   // ── Active nav on scroll ─────────────────────────────
-  const sections = ['lab1', 'lab2'];
+  const sections = ['lab'];
   const navLinks = document.querySelectorAll('.nav-link');
 
   const observer = new IntersectionObserver((entries) => {
@@ -1440,7 +1257,7 @@ For each bottleneck you find, suggest what would need to change to handle 100× 
   }, { threshold: 0.25 });
 
   document.querySelectorAll('[id]').forEach(el => {
-    if (['overview','lab1','lab2'].includes(el.id)) observer.observe(el);
+    if (['overview','lab'].includes(el.id)) observer.observe(el);
   });
 
   // ── Close sidebar on mobile nav click ────────────────
