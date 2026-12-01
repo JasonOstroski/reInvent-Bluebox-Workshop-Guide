@@ -850,7 +850,6 @@
 
   <div class="nav-section">
     <div class="nav-label">Resources</div>
-    <a href="#troubleshooting" class="nav-link">🔧 Troubleshooting</a>
     <a href="https://docs.bluebox.ai" class="nav-link" target="_blank">📖 Bluebox Docs</a>
     <a href="https://bluebox.ai" class="nav-link" target="_blank">🌐 bluebox.ai</a>
   </div>
@@ -1184,59 +1183,6 @@
       <li><strong>Detect and fix issues:</strong> when something does go wrong, Bluebox finds the root cause and passes an evidence-backed plan to your coding agent to fix it.</li>
     </ul>
     <p style="color: #374151; line-height: 1.75; margin-bottom: 24px;">All of that production feedback goes back to your coding agent, so it keeps improving your code and reliability and rolling out new features. You can even use the loop to automate clearing out your backlog. In today's lab you worked through the last step — detecting and fixing an issue — and took a first look at planning ahead for a sale.</p>
-  </section>
-
-  <!-- ═══════════════════════════════════════════ -->
-  <!-- TROUBLESHOOTING                             -->
-  <!-- ═══════════════════════════════════════════ -->
-  <section class="content-section" id="troubleshooting">
-    <div class="section-eyebrow">Reference</div>
-    <div class="section-title">Troubleshooting</div>
-    <p class="section-intro">Common issues and quick fixes. If you're stuck during the workshop, check here first before asking for help.</p>
-
-    <h3 class="subsection">Workspace &amp; CLI</h3>
-
-    <div class="step">
-      <div class="step-header">
-        <div class="step-num" style="background: var(--gray-mid); color: var(--dark);">?</div>
-        <div class="step-title">The <code>bluebox</code> command is not found after install</div>
-      </div>
-      <div class="step-body">
-        <p>Open a new terminal window, or add the install directory to your PATH for the current session:</p>
-        <div class="code-block">
-          <div class="code-block-header">
-            <span class="code-lang">bash</span>
-            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
-          </div>
-          <pre>export PATH="$HOME/.bluebox/bin:$PATH"</pre>
-        </div>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-header">
-        <div class="step-num" style="background: var(--gray-mid); color: var(--dark);">?</div>
-        <div class="step-title">The CLI says my token expired</div>
-      </div>
-      <div class="step-body">
-        <p>CLI sign-in tokens expire after 14 days of inactivity. Re-authenticate with:</p>
-        <div class="code-block">
-          <div class="code-block-header">
-            <span class="code-lang">bash</span>
-            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
-          </div>
-          <pre>bluebox auth login</pre>
-        </div>
-      </div>
-    </div>
-
-    <div class="callout tip">
-      <div class="callout-icon">💡</div>
-      <div class="callout-body">
-        <div class="callout-label">Still stuck?</div>
-        <p>Check the full <a href="https://docs.bluebox.ai/faq" target="_blank">Bluebox FAQ</a> or ask your workshop instructor for help.</p>
-      </div>
-    </div>
   </section>
 
   <!-- ── FOOTER ─────────────────────────────── -->
