@@ -841,14 +841,16 @@
 
   <div class="nav-section">
     <div class="nav-label">Lab</div>
-    <a href="#lab" class="nav-link">🔍 Observe, Investigate &amp; Fix <span class="badge">25 min</span></a>
+    <a href="#lab-observe" class="nav-link">👀 1 — Observe with Bluebox</a>
+    <a href="#lab-chat" class="nav-link">💬 2 — Chat for Insights</a>
+    <a href="#lab-investigate" class="nav-link">🔍 3 — Investigate &amp; Fix</a>
+    <a href="#lab-improve" class="nav-link">🚀 4 — How Do We Improve?</a>
   </div>
 
   <div class="nav-section">
     <div class="nav-label">Resources</div>
     <a href="#troubleshooting" class="nav-link">🔧 Troubleshooting</a>
     <a href="https://docs.bluebox.ai" class="nav-link" target="_blank">📖 Bluebox Docs</a>
-    <a href="https://github.com/JasonOstroski/BlueboxWorkshop2026" class="nav-link" target="_blank">💻 Demo App Repo</a>
     <a href="https://bluebox.ai" class="nav-link" target="_blank">🌐 bluebox.ai</a>
   </div>
 </nav>
@@ -1027,7 +1029,7 @@
     </div>
     <p class="section-intro">The Workshop Shop is running and sending telemetry to Bluebox. You'll explore that data, ask questions about it, investigate a production problem, and look ahead to an upcoming sale — all from the Bluebox UI.</p>
 
-    <h3 class="subsection">1 — Observe with Bluebox</h3>
+    <h3 class="subsection" id="lab-observe">1 — Observe with Bluebox</h3>
     <div class="step">
       <div class="step-header">
         <div class="step-num">1</div>
@@ -1049,7 +1051,7 @@
       </div>
     </div>
 
-    <h3 class="subsection">2 — Chat for Insights</h3>
+    <h3 class="subsection" id="lab-chat">2 — Chat for Insights</h3>
     <div class="step">
       <div class="step-header">
         <div class="step-num">2</div>
@@ -1075,7 +1077,7 @@
       </div>
     </div>
 
-    <h3 class="subsection">3 — Investigate &amp; Fix</h3>
+    <h3 class="subsection" id="lab-investigate">3 — Investigate &amp; Fix</h3>
     <div class="step">
       <div class="step-header">
         <div class="step-num">3</div>
@@ -1132,7 +1134,7 @@
       </div>
     </div>
 
-    <h3 class="subsection">4 — How Do We Improve?</h3>
+    <h3 class="subsection" id="lab-improve">4 — How Do We Improve?</h3>
     <div class="step">
       <div class="step-header">
         <div class="step-num">6</div>
@@ -1245,7 +1247,7 @@
   }
 
   // ── Active nav on scroll ─────────────────────────────
-  const sections = ['lab'];
+  const sections = ['overview','lab-observe','lab-chat','lab-investigate','lab-improve'];
   const navLinks = document.querySelectorAll('.nav-link');
 
   const observer = new IntersectionObserver((entries) => {
@@ -1256,10 +1258,10 @@
         if (active) active.classList.add('active');
       }
     });
-  }, { threshold: 0.25 });
+  }, { rootMargin: '-15% 0px -75% 0px', threshold: 0 });
 
   document.querySelectorAll('[id]').forEach(el => {
-    if (['overview','lab'].includes(el.id)) observer.observe(el);
+    if (sections.includes(el.id)) observer.observe(el);
   });
 
   // ── Close sidebar on mobile nav click ────────────────
