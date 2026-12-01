@@ -845,6 +845,7 @@
     <a href="#lab-chat" class="nav-link">💬 2 — Chat for Insights</a>
     <a href="#lab-investigate" class="nav-link">🔍 3 — Investigate &amp; Fix</a>
     <a href="#lab-improve" class="nav-link">🚀 4 — How Do We Improve?</a>
+    <a href="#lab-wrapup" class="nav-link">🔄 Wrap Up — The Agentic Dev Loop</a>
   </div>
 
   <div class="nav-section">
@@ -955,17 +956,6 @@
     </div>
 
     <p style="color: var(--gray); font-style: italic; font-size: 14px; margin-top: 4px; margin-bottom: 24px;">Bluebox is the missing production observability layer. It checks what your agent can't see, so you can merge with confidence.</p>
-
-    <h3 class="subsection">The agentic dev loop</h3>
-    <p style="color: #374151; line-height: 1.75; margin-bottom: 16px;">Give your coding agent — Kiro, GitHub Copilot, Claude Code or any other — a view into production, and it can build and ship better than our human-driven processes ever did. That's the vision behind Bluebox: an agentic loop that builds, delivers and keeps improving your code, with production feedback flowing back into every step.</p>
-    <img src="agentic-dev-loop.png" alt="Bluebox agentic dev loop: augment coding with context, safeguard deployments, rollout control, and detect and fix issues, in a continuous cycle" style="width: 100%; max-width: 760px; border-radius: 10px; border: 1px solid var(--gray-mid); margin: 0 0 20px;" />
-    <ul style="color: #374151; line-height: 1.75; margin: 0 0 16px 20px;">
-      <li><strong>Augment coding with context:</strong> your agent sees how your systems actually run — service flows, user traffic, architecture — so it plans and builds features that fit your implementation. The result is higher quality code with less prompting, iteration and token usage.</li>
-      <li><strong>Safeguard deployments:</strong> before shipping, check whether it's the right time to deploy. Are there issues right now, and what's the impact radius of this change?</li>
-      <li><strong>Rollout control:</strong> watch the rollout in real time, validate that the new feature or fix works as expected, and roll back if quality degrades.</li>
-      <li><strong>Detect and fix issues:</strong> when something does go wrong, Bluebox finds the root cause and passes an evidence-backed plan to your coding agent to fix it.</li>
-    </ul>
-    <p style="color: #374151; line-height: 1.75; margin-bottom: 24px;">All of that production feedback goes back to your coding agent, so it keeps improving your code and reliability and rolling out new features. You can even use the loop to automate clearing out your backlog. In today's lab we'll focus on the last step — detecting and fixing an issue — and take a first look at planning ahead for a sale.</p>
 
     <h3 class="subsection">What's already set up for you</h3>
     <p style="color: #374151; line-height: 1.75; margin-bottom: 12px;">The connections have been configured ahead of time, so you can go straight to the lab. Here's what's running in your environment:</p>
@@ -1183,6 +1173,17 @@
       <div class="checklist-item"><div class="check-box"></div><span>Saw the GitHub issue Bluebox created for the coding agent</span></div>
       <div class="checklist-item"><div class="check-box"></div><span>Asked Bluebox what to resolve before the Flash Sale</span></div>
     </div>
+
+    <h3 class="subsection" id="lab-wrapup">Wrap Up — The Agentic Dev Loop</h3>
+    <p style="color: #374151; line-height: 1.75; margin-bottom: 16px;">Give your coding agent — Kiro, GitHub Copilot, Claude Code or any other — a view into production, and it can build and ship better than our human-driven processes ever did. That's the vision behind Bluebox: an agentic loop that builds, delivers and keeps improving your code, with production feedback flowing back into every step.</p>
+    <img src="agentic-dev-loop.png" alt="Bluebox agentic dev loop: augment coding with context, safeguard deployments, rollout control, and detect and fix issues, in a continuous cycle" style="width: 100%; max-width: 760px; border-radius: 10px; border: 1px solid var(--gray-mid); margin: 0 0 20px;" />
+    <ul style="color: #374151; line-height: 1.75; margin: 0 0 16px 20px;">
+      <li><strong>Augment coding with context:</strong> your agent sees how your systems actually run — service flows, user traffic, architecture — so it plans and builds features that fit your implementation. The result is higher quality code with less prompting, iteration and token usage.</li>
+      <li><strong>Safeguard deployments:</strong> before shipping, check whether it's the right time to deploy. Are there issues right now, and what's the impact radius of this change?</li>
+      <li><strong>Rollout control:</strong> watch the rollout in real time, validate that the new feature or fix works as expected, and roll back if quality degrades.</li>
+      <li><strong>Detect and fix issues:</strong> when something does go wrong, Bluebox finds the root cause and passes an evidence-backed plan to your coding agent to fix it.</li>
+    </ul>
+    <p style="color: #374151; line-height: 1.75; margin-bottom: 24px;">All of that production feedback goes back to your coding agent, so it keeps improving your code and reliability and rolling out new features. You can even use the loop to automate clearing out your backlog. In today's lab you worked through the last step — detecting and fixing an issue — and took a first look at planning ahead for a sale.</p>
   </section>
 
   <!-- ═══════════════════════════════════════════ -->
@@ -1268,7 +1269,7 @@
   }
 
   // ── Active nav on scroll ─────────────────────────────
-  const sections = ['overview','lab-observe','lab-chat','lab-investigate','lab-improve'];
+  const sections = ['overview','lab-observe','lab-chat','lab-investigate','lab-improve','lab-wrapup'];
   const navLinks = document.querySelectorAll('.nav-link');
 
   const observer = new IntersectionObserver((entries) => {
